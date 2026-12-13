@@ -33,3 +33,9 @@ done
 ```
 - puppeteer chrome 은 `libatk` 부재로 안 뜬다. playwright chromium 을 쓰고, AppArmor 가 샌드박스를 막아 `--no-sandbox` 가 필요하다.
 - 뽑은 SVG 는 chromium `--screenshot` 으로 PNG 를 떠서 눈으로 확인한다.
+
+## Branches (git flow)
+
+- Work PRs (`feat/`, `fix/`, `docs/`, `chore/`) target `develop` and squash-merge.
+- `main` takes only `release/x.y.z` (merge commit, then tag `vx.y.z`) and `hotfix/` (then merge `main` back into `develop`).
+- Both branches are protected by rulesets ("main via PR", "develop via PR"), with strict status checks; direct pushes are rejected.
