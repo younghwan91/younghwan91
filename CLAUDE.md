@@ -26,10 +26,10 @@ README 플로우차트는 archify 로 만든 SVG 이미지다. 원본은 `docs/d
 ```bash
 export ARCHIFY_CHROME=~/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome ARCHIFY_CHROME_NO_SANDBOX=1
 A=~/.claude/skills/archify/bin/archify.mjs
-for l in en ko; do
-  node $A finalize dataflow docs/diagrams/architecture.$l.json docs/diagrams/architecture.$l.html --quality showcase --out-dir /tmp/archify-review-$l
-  node scripts/export_diagram_svg.mjs docs/diagrams/architecture.$l.html docs/images/architecture-$l
-done
+(set -e; for l in en ko; do
+  node $A finalize dataflow docs/diagrams/architecture.$l.json docs/diagrams/architecture.$l.html --quality showcase --out-dir "$(mktemp -d)"
+  node $A export-svg dataflow docs/diagrams/architecture.$l.json docs/images/architecture-$l --theme both --quality showcase
+done)
 ```
 - puppeteer chrome 은 `libatk` 부재로 안 뜬다. playwright chromium 을 쓰고, AppArmor 가 샌드박스를 막아 `--no-sandbox` 가 필요하다.
 - 뽑은 SVG 는 chromium `--screenshot` 으로 PNG 를 떠서 눈으로 확인한다.
