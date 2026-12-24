@@ -26,7 +26,8 @@
       "sublabel": "키움 · 뉴스 · 재무",
       "stage": 0,
       "row": 0,
-      "tag": "한국"
+      "tag": "한국",
+      "width": 150
     },
     {
       "id": "kr-pipeline",

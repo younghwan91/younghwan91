@@ -26,7 +26,8 @@
       "sublabel": "kiwoom · news · fundamentals",
       "stage": 0,
       "row": 0,
-      "tag": "Korea"
+      "tag": "Korea",
+      "width": 150
     },
     {
       "id": "kr-pipeline",

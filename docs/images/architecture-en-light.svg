@@ -442,7 +442,7 @@ svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec;
         <text x="530" y="68" class="t-heading" font-size="9" font-weight="600" text-anchor="middle">03 / Research · strategy</text>
 
         <!-- Flow paths -->
-        <path data-edge-from="kr-clients" data-edge-to="kr-pipeline" data-edge-label="market data" data-edge-key="0" data-edge-id="kr-ingest" data-composition-points="156,157;259,157" d="M 156 157 L 259 157" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="kr-clients" data-edge-to="kr-pipeline" data-edge-label="market data" data-edge-key="0" data-edge-id="kr-ingest" data-composition-points="175,157;259,157" d="M 175 157 L 259 157" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         <path data-edge-from="kr-pipeline" data-edge-to="kr-flow-map" data-edge-label="time series" data-edge-key="1" data-edge-id="kr-flow-read" data-composition-points="371,148;455,148" d="M 371 148 L 455 148" class="a-emphasis" data-animate="edge" style="--step:1" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         <path data-edge-from="kr-pipeline" data-edge-to="kr-strategies" data-edge-label="time series" data-edge-key="2" data-edge-id="kr-read" data-composition-points="371,166;413,166;413,253;455,253" d="M 371 166 L 401 166 Q 413 166 413 178 L 413 241 Q 413 253 425 253 L 455 253" class="a-emphasis" data-animate="edge" style="--step:2" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
         <path data-edge-from="kr-core" data-edge-to="kr-strategies" data-edge-label="rules · costs" data-edge-key="3" data-edge-id="kr-core-use" data-composition-points="371,271;455,271" d="M 371 271 L 455 271" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.4" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
@@ -454,15 +454,15 @@ svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec;
         <!-- Nodes -->
         <g id="node-kr-clients" data-node-id="kr-clients" data-node-label="KRX clients" tabindex="0" role="button" aria-label="Focus KRX clients, kiwoom · news · fundamentals, 01 / Data sources" aria-pressed="false" data-node-kind="external" data-node-sublabel="kiwoom · news · fundamentals" data-node-tag="Korea" data-node-context="01 / Data sources" data-node-card="">
           <title>KRX clients · kiwoom · news · fundamentals · 01 / Data sources · Korea</title>
-          <rect x="44" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="44" y="128" width="112" height="58" rx="6" class="c-external" data-animate="node" style="--step:0" stroke-width="1.5"/>
-          <g data-sigil-anchor="" data-detail-anchor="stack"><g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(53 135) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+          <rect x="25" y="128" width="150" height="58" rx="6" class="c-mask"/>
+          <rect x="25" y="128" width="150" height="58" rx="6" class="c-external" data-animate="node" style="--step:0" stroke-width="1.5"/>
+          <g data-sigil-anchor="" data-detail-anchor="stack"><g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(34 135) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g></g>
-          <text data-node-label="" data-detail-anchor="stack" x="73" y="145" class="t-primary" font-size="11.4" font-weight="600" text-anchor="start" data-card-width="77">KRX clients</text>
-          <text data-detail="context" data-detail-anchor="stack" x="50" y="161.5" class="t-muted" font-size="6.1" text-anchor="start" data-card-width="100" textLength="100" lengthAdjust="spacingAndGlyphs">kiwoom · news · fundamentals</text>
-          <text data-detail="fine" x="50" y="175" class="t-external" font-size="7" text-anchor="start" data-card-width="100">Korea</text>
+          <text data-node-label="" data-detail-anchor="stack" x="54" y="145" class="t-primary" font-size="11.5" font-weight="600" text-anchor="start" data-card-width="115">KRX clients</text>
+          <text data-detail="context" data-detail-anchor="stack" x="31" y="161.5" class="t-muted" font-size="8" text-anchor="start" data-card-width="138">kiwoom · news · fundamentals</text>
+          <text data-detail="fine" x="31" y="175" class="t-external" font-size="7" text-anchor="start" data-card-width="138">Korea</text>
         </g>
 
         <g id="node-kr-pipeline" data-node-id="kr-pipeline" data-node-label="quant-airflow" tabindex="0" role="button" aria-label="Focus quant-airflow, TimescaleDB, 02 / Ingest · store" aria-pressed="false" data-node-kind="database" data-node-sublabel="TimescaleDB" data-node-context="02 / Ingest · store" data-node-card="">
@@ -583,8 +583,8 @@ svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec;
 
         <!-- Flow labels -->
         <g data-detail="context" data-edge-from="kr-clients" data-edge-to="kr-pipeline" data-edge-label="market data" data-edge-key="0" data-edge-id="kr-ingest">
-          <rect x="174.55" y="136" width="65.9" height="16" rx="8" class="c-mask c-pill c-pill-emphasis"/>
-          <text x="207.5" y="147" class="t-edge-emphasis" font-size="8" text-anchor="middle">market data</text>
+          <rect x="184.05" y="136" width="65.9" height="16" rx="8" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="217" y="147" class="t-edge-emphasis" font-size="8" text-anchor="middle">market data</text>
         </g>
         <g data-detail="context" data-edge-from="kr-pipeline" data-edge-to="kr-flow-map" data-edge-label="time series" data-edge-key="1" data-edge-id="kr-flow-read">
           <rect x="380.05" y="127" width="65.9" height="16" rx="8" class="c-mask c-pill c-pill-emphasis"/>
