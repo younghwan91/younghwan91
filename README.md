@@ -9,7 +9,7 @@
 
 **Open-source quant infrastructure &amp; numerical optimization systems.**
 
-Ph.D. in Mechanical Engineering (*mathematical optimization*) · ML &amp; perception engineer **@ Doosan Robotics** by day.
+Ph.D. in Mechanical Engineering (*numerical optimization*) · ML &amp; perception engineer **@ Doosan Robotics** by day.
 
 [한국어](README.ko.md) · **English** | [Homepage](https://younghwan91.github.io/) · [LinkedIn](https://www.linkedin.com/in/younghwan-chae/) · [Email](mailto:chyohw97@gmail.com) · [Résumé (PDF)](https://github.com/younghwan91/resume/releases/latest/download/resume_en.pdf)
 
@@ -26,7 +26,7 @@ Ph.D. in Mechanical Engineering (*mathematical optimization*) · ML &amp; percep
 | Repository | Description |
 |------------|-------------|
 | [**sector-flow**](https://github.com/younghwan91/sector-flow) | One map of which investor groups sold and bought which sectors today |
-| [**krx-news-client**](https://github.com/younghwan91/krx-news-client) | DART filings and Toss Securities news in one schema |
+| [**krx-news-client**](https://github.com/younghwan91/krx-news-client) | DART filings and Korean market news (Yonhap RSS, Naver Search API) in one schema |
 | [**krx-fundamentals-client**](https://github.com/younghwan91/krx-fundamentals-client) | Company fundamentals from DART, KRX and Naver as Pydantic models |
 | [**krx-quant-core**](https://github.com/younghwan91/krx-quant-core) | Shared core for KRX market rules, costs, order guards and validation statistics |
 
