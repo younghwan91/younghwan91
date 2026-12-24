@@ -1,6 +1,6 @@
 # younghwan91 — GitHub 프로필 README (PUBLIC)
 
-`main` 푸시 = github.com/younghwan91 첫 화면에 즉시 공개. **(전역 '묻지 않고 진행' 규칙의 예외) 커밋·푸시는 반드시 사용자 확인 후에만 실행한다.**
+`main` 에 머지되면 github.com/younghwan91 첫 화면에 즉시 공개된다(직접 푸시는 룰셋이 막는다). **(전역 '묻지 않고 진행' 규칙의 예외) 커밋·푸시는 반드시 사용자 확인 후에만 실행한다.**
 
 ## 두 판
 - `README.md`(영어, 기본) · `README.ko.md`(한국어). 항상 둘 다 같은 커밋에서 고친다.
@@ -31,7 +31,7 @@ A=~/.claude/skills/archify/bin/archify.mjs
   node $A export-svg dataflow docs/diagrams/architecture.$l.json docs/images/architecture-$l --theme both --quality showcase
 done)
 ```
-- puppeteer chrome 은 `libatk` 부재로 안 뜬다. playwright chromium 을 쓰고, AppArmor 가 샌드박스를 막아 `--no-sandbox` 가 필요하다.
+- playwright chromium 을 쓴다. AppArmor 가 샌드박스를 막으므로 직접 띄울 때는 `--no-sandbox` 가 필요하다(archify 에는 위의 `ARCHIFY_CHROME_NO_SANDBOX=1`).
 - 뽑은 SVG 는 chromium `--screenshot` 으로 PNG 를 떠서 눈으로 확인한다.
 
 ## Branches (git flow)
