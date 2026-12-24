@@ -11,7 +11,7 @@
 
 기계공학 박사(*수치 최적화*) · 낮에는 **두산로보틱스** ML · 인지 엔지니어로 일합니다.
 
-**한국어** · [English](README.md) | [Homepage](https://younghwan91.github.io/) · [LinkedIn](https://www.linkedin.com/in/younghwan-chae/) · [Email](mailto:chyohw97@gmail.com) · [이력서 (PDF)](https://github.com/younghwan91/resume/releases/latest/download/resume_ko.pdf)
+**한국어** · [English](README.md) | [홈페이지](https://younghwan91.github.io/) · [LinkedIn](https://www.linkedin.com/in/younghwan-chae/) · [이메일](mailto:chyohw97@gmail.com) · [이력서 (PDF)](https://github.com/younghwan91/resume/releases/latest/download/resume_ko.pdf)
 
 </div>
 
@@ -26,13 +26,13 @@
 | 저장소 | 설명 |
 |--------|------|
 | [**sector-flow**](https://github.com/younghwan91/sector-flow) | 오늘 어느 투자 주체가 어느 섹터를 넘기고 넘겨받았는지 한 장의 지도로 봅니다 |
-| [**krx-news-client**](https://github.com/younghwan91/krx-news-client) | DART 공시와 토스증권 뉴스를 한 스키마로 받습니다 |
+| [**krx-news-client**](https://github.com/younghwan91/krx-news-client) | DART 공시와 증시 뉴스(연합뉴스 RSS·네이버 검색 API)를 한 스키마로 받습니다 |
 | [**krx-fundamentals-client**](https://github.com/younghwan91/krx-fundamentals-client) | DART·KRX·네이버의 기업 펀더멘털을 Pydantic 모델로 돌려줍니다 |
 | [**krx-quant-core**](https://github.com/younghwan91/krx-quant-core) | 시장 규칙·비용·주문 가드·검증 통계를 한 군데서 맞추는 공통 코어입니다 |
 
 ## 그 밖의 저장소
 
-- **데이터 파이프라인:** [quant-airflow](https://github.com/younghwan91/quant-airflow) — 상장폐지 종목까지 담는 Airflow + TimescaleDB 한국 주식 시세·재무 적재
+- **데이터 파이프라인:** [quant-airflow](https://github.com/younghwan91/quant-airflow) — 상장폐지 종목까지 포함한 한국 주식 시세·펀더멘털을 Airflow 로 TimescaleDB 에 적재합니다
 - **리서치 (한국):** [swing-it](https://github.com/younghwan91/swing-it) · [daytrade-it](https://github.com/younghwan91/daytrade-it) · [scalp-it](https://github.com/younghwan91/scalp-it)
 - **리서치 (미국 · 크립토):** [portfolio-research](https://github.com/younghwan91/portfolio-research) · [macro-sector-agent](https://github.com/younghwan91/macro-sector-agent) · [quantbox](https://github.com/younghwan91/quantbox) · [crypto-quant-insights](https://github.com/younghwan91/crypto-quant-insights)
 - **공부 · 도구:** [automated-stock-trading-systems](https://github.com/younghwan91/automated-stock-trading-systems) · [resume](https://github.com/younghwan91/resume)
