@@ -35,6 +35,7 @@
 - **데이터 파이프라인:** [quant-airflow](https://github.com/younghwan91/quant-airflow) — 상장폐지 종목까지 포함한 한국 주식 시세·펀더멘털을 Airflow 로 TimescaleDB 에 적재합니다
 - **리서치 (한국):** [swing-it](https://github.com/younghwan91/swing-it) · [daytrade-it](https://github.com/younghwan91/daytrade-it) · [scalp-it](https://github.com/younghwan91/scalp-it)
 - **리서치 (미국 · 크립토):** [portfolio-research](https://github.com/younghwan91/portfolio-research) · [macro-sector-agent](https://github.com/younghwan91/macro-sector-agent) · [quantbox](https://github.com/younghwan91/quantbox) · [crypto-quant-insights](https://github.com/younghwan91/crypto-quant-insights)
+- **엔지니어링:** [trabec](https://github.com/younghwan91/trabec) — 하중 방향이 불확실한 부품을 위한 복셀 위상 최적화
 - **공부 · 도구:** [automated-stock-trading-systems](https://github.com/younghwan91/automated-stock-trading-systems) · [resume](https://github.com/younghwan91/resume)
 
 ## 아키텍처 개요
