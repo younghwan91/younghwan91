@@ -35,6 +35,7 @@ Ph.D. in Mechanical Engineering (*mathematical optimization*) · ML &amp; percep
 - **Data pipeline:** [quant-airflow](https://github.com/younghwan91/quant-airflow) — Airflow + TimescaleDB for Korean equity prices and fundamentals, delisted names included
 - **Research (Korea):** [swing-it](https://github.com/younghwan91/swing-it) · [daytrade-it](https://github.com/younghwan91/daytrade-it) · [scalp-it](https://github.com/younghwan91/scalp-it)
 - **Research (US &amp; crypto):** [portfolio-research](https://github.com/younghwan91/portfolio-research) · [macro-sector-agent](https://github.com/younghwan91/macro-sector-agent) · [quantbox](https://github.com/younghwan91/quantbox) · [crypto-quant-insights](https://github.com/younghwan91/crypto-quant-insights)
+- **Engineering:** [trabec](https://github.com/younghwan91/trabec) — Voxel topology optimization for parts whose load direction is uncertain
 - **Study &amp; tools:** [automated-stock-trading-systems](https://github.com/younghwan91/automated-stock-trading-systems) · [resume](https://github.com/younghwan91/resume)
 
 ## Architecture Overview
