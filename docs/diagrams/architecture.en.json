@@ -26,7 +26,8 @@
       "sublabel": "kiwoom · news · fundamentals",
       "stage": 0,
       "row": 0,
-      "tag": "Korea"
+      "tag": "Korea",
+      "width": 150
     },
     {
       "id": "kr-pipeline",
@@ -45,13 +46,24 @@
       "row": 1
     },
     {
-      "id": "kr-strategies",
+      "id": "kr-flow-map",
       "type": "backend",
-      "label": "swing-it · sector-flow",
-      "sublabel": "daytrade-it · scalp-it",
+      "label": "sector-flow",
+      "sublabel": "investor flow map",
       "stage": 2,
       "row": 0,
-      "width": 150
+      "width": 150,
+      "yOffset": -9
+    },
+    {
+      "id": "kr-strategies",
+      "type": "backend",
+      "label": "swing-it · scalp-it",
+      "sublabel": "daytrade-it",
+      "stage": 2,
+      "row": 1,
+      "width": 150,
+      "yOffset": -9
     },
     {
       "id": "us-source",
@@ -115,6 +127,13 @@
       "variant": "emphasis"
     },
     {
+      "id": "kr-flow-read",
+      "from": "kr-pipeline",
+      "to": "kr-flow-map",
+      "label": "time series",
+      "variant": "emphasis"
+    },
+    {
       "id": "kr-read",
       "from": "kr-pipeline",
       "to": "kr-strategies",
@@ -126,8 +145,7 @@
       "from": "kr-core",
       "to": "kr-strategies",
       "label": "rules · costs",
-      "fromSide": "right",
-      "toSide": "bottom"
+      "labelDy": 22
     },
     {
       "id": "us-ingest",

@@ -1,6 +1,6 @@
 # younghwan91 — GitHub 프로필 README (PUBLIC)
 
-`main` 푸시 = github.com/younghwan91 첫 화면에 즉시 공개. **(전역 '묻지 않고 진행' 규칙의 예외) 커밋·푸시는 반드시 사용자 확인 후에만 실행한다.**
+`main` 에 머지되면 github.com/younghwan91 첫 화면에 즉시 공개된다(직접 푸시는 룰셋이 막는다). **(전역 '묻지 않고 진행' 규칙의 예외) 커밋·푸시는 반드시 사용자 확인 후에만 실행한다.**
 
 ## 두 판
 - `README.md`(영어, 기본) · `README.ko.md`(한국어). 항상 둘 다 같은 커밋에서 고친다.
@@ -20,16 +20,26 @@ README 는 다른 레포들의 요약이다. 갱신할 때는 각 레포 상태�
 - 코드에 아직 없는 계획·예정 연결은 그리지 않는다. 각 레포 자기 README 가 하는 말과 어긋나지 않게.
 - 레포 개명 시 옛 이름은 흔적 없이 지운다("formerly X" 도 남기지 않는다).
 
+## 영상 그리드
+맨 위 그리드는 `docs/images/grid/*.gif` 이고 `scripts/make_grid.sh` 가 각 레포에 **이미 공개된** GIF 를 받아 줄여 만든다.
+미공개 작업물은 넣지 않는다. real2sim(Physics-IQ, pi4)·trabec 드론(JeNo 5.1) 영상은 그리드 아래 출처 표기를 꼭 남긴다.
+
 ## 다이어그램 (archify — mermaid 쓰지 않는다)
 README 플로우차트는 archify 로 만든 SVG 이미지다. 원본은 `docs/diagrams/architecture.{en,ko}.json`,
 결과물은 `docs/images/architecture-{en,ko}-{light,dark}.svg`. 고칠 때는 JSON 두 판을 같이 고치고 다시 뽑는다.
 ```bash
 export ARCHIFY_CHROME=~/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome ARCHIFY_CHROME_NO_SANDBOX=1
 A=~/.claude/skills/archify/bin/archify.mjs
-for l in en ko; do
-  node $A finalize dataflow docs/diagrams/architecture.$l.json docs/diagrams/architecture.$l.html --quality showcase --out-dir /tmp/archify-review-$l
-  node scripts/export_diagram_svg.mjs docs/diagrams/architecture.$l.html docs/images/architecture-$l
-done
+(set -e; for l in en ko; do
+  node $A finalize dataflow docs/diagrams/architecture.$l.json docs/diagrams/architecture.$l.html --quality showcase --out-dir "$(mktemp -d)"
+  node $A export-svg dataflow docs/diagrams/architecture.$l.json docs/images/architecture-$l --theme both --quality showcase
+done)
 ```
-- puppeteer chrome 은 `libatk` 부재로 안 뜬다. playwright chromium 을 쓰고, AppArmor 가 샌드박스를 막아 `--no-sandbox` 가 필요하다.
+- playwright chromium 을 쓴다. AppArmor 가 샌드박스를 막으므로 직접 띄울 때는 `--no-sandbox` 가 필요하다(archify 에는 위의 `ARCHIFY_CHROME_NO_SANDBOX=1`).
 - 뽑은 SVG 는 chromium `--screenshot` 으로 PNG 를 떠서 눈으로 확인한다.
+
+## Branches (git flow)
+
+- Work PRs (`feat/`, `fix/`, `docs/`, `chore/`) target `develop` and squash-merge.
+- `main` takes only `release/x.y.z` (merge commit, then tag `vx.y.z`) and `hotfix/` (then merge `main` back into `develop`).
+- Both branches are protected by rulesets ("main via PR", "develop via PR"), with strict status checks; direct pushes are rejected.

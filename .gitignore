@@ -1,4 +1,2 @@
-__pycache__/
-*.pyc
 docs/diagrams/*.html
-docs/diagrams/*.delivery.json
+docs/diagrams/*.delivery*.json
