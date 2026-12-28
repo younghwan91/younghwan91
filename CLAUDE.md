@@ -20,6 +20,10 @@ README 는 다른 레포들의 요약이다. 갱신할 때는 각 레포 상태�
 - 코드에 아직 없는 계획·예정 연결은 그리지 않는다. 각 레포 자기 README 가 하는 말과 어긋나지 않게.
 - 레포 개명 시 옛 이름은 흔적 없이 지운다("formerly X" 도 남기지 않는다).
 
+## 영상 그리드
+맨 위 그리드는 `docs/images/grid/*.gif` 이고 `scripts/make_grid.sh` 가 각 레포에 **이미 공개된** GIF 를 받아 줄여 만든다.
+미공개 작업물은 넣지 않는다. real2sim(Physics-IQ, pi4)·trabec 드론(JeNo 5.1) 영상은 그리드 아래 출처 표기를 꼭 남긴다.
+
 ## 다이어그램 (archify — mermaid 쓰지 않는다)
 README 플로우차트는 archify 로 만든 SVG 이미지다. 원본은 `docs/diagrams/architecture.{en,ko}.json`,
 결과물은 `docs/images/architecture-{en,ko}-{light,dark}.svg`. 고칠 때는 JSON 두 판을 같이 고치고 다시 뽑는다.
